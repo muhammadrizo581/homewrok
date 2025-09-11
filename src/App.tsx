@@ -1,7 +1,7 @@
 import { Routes, Route } from "react-router-dom";
-import Foods from "./Components/Foods";
-import ToDoList from "./Components/ToDoList";
-import Users from "./Components/Users";
+import Foods from "./Pages/Foods";
+import ToDoList from "./Pages/ToDoList";
+import Users from "./Pages/Users";
 import Header from "./Components/Header";
 
 const App = () => {
