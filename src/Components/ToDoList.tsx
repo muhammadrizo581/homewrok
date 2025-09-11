@@ -22,8 +22,9 @@ const ToDoList = () => {
   }, []);
 
   return (
-      <div className="container capitalize mx-auto p-6">          
-      <h1 className="text-[30px] font-bold mb-4">{loading ? "Loading..." : "ToDoList"}</h1>
+    <div className="container capitalize mx-auto p-6">
+      <h1 className="text-[36px] font-bold mb-6">To Do List</h1>
+      {loading && <div className="text-center text-gray-500">Loading...</div>}
 
       <div className="grid grid-cols-3 gap-4">
         {data.map((item) => (
@@ -34,7 +35,7 @@ const ToDoList = () => {
             <div className="flex-1">
               <h2 className="text-lg font-semibold">{item.title}</h2>
               <p className="text-[14px] text-[gray]">
-                ID: {item.id} · User: {item.userId}
+                ID: {item.id} User: {item.userId}
               </p>
             </div>
 
